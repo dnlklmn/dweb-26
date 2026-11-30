@@ -17,14 +17,13 @@ Available for work: yes
 Email: hey@danielkalman.design
 Contact: https://danielkalman.design/ask
 
-Bio: "I think in systems, design and build with AI, then prove it works for people and agents."
+Bio: "I design technical products. Mostly in the open."
 
-Philosophy: "Designer who codes. I think in systems, design and build with AI, then prove it works for people and agents. I build prototypes to validate ideas fast and design systems to keep things from falling apart."
+Philosophy: "Designer who codes. I design technical products. Mostly in the open. I build prototypes to validate ideas fast and design systems to keep things from falling apart."
 
 Links:
 - LinkedIn: https://www.linkedin.com/in/dnlklmn/
 - GitHub: https://github.com/dnlklmn
-- Bluesky: https://bsky.app/profile/dnlklmn.online
 - Ask the AI guide: https://danielkalman.design/ask
 - MCP server: https://danielkalman.design/api/mcp
 
@@ -36,7 +35,7 @@ Links:
 
 April 2026 – Present · Berlin, Germany
 
-As part of the core team I design the web and desktop apps, take proposals from research through to shipped code, and look after the design system.
+I’m responsible for design direction and planning across the web and desktop apps, and take proposals from research through to shipped code. The design system I’m building lets the team move without waiting on me, and all of it happens in the open at chat.zulip.org.
 
 ### Biene Club — AI consulting
 

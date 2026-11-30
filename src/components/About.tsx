@@ -21,6 +21,7 @@ import EntropyLogo from "../assets/about/EntropyLogo";
 import RadicleLogo from "../assets/about/RadicleLogo";
 import ParityLogo from "../assets/about/ParityLogo";
 import quartersLogo from "../assets/about/quarters.png";
+import portrait from "../assets/about/daniel.webp";
 import SatoshiPayLogo from "../assets/about/SatoshiPayLogo";
 import LinkuriousLogo from "../assets/about/LinkuriousLogo";
 import DotLoopLogo from "../assets/about/DotLoopLogo";
@@ -145,8 +146,7 @@ const About: React.FC = () => {
             className={`${cell} w-1/2 pt-12 flex flex-col gap-4 justify-end p-2`}
           >
             <p className="text-xl font-normal leading-relaxed max-w-[75%]">
-              I think in systems, design and build with AI, then prove it works
-              for people and agents.
+              I design technical products. Mostly in the open.
             </p>
           </div>
           <div className="w-1/4 flex flex-col gap-2 justify-end p-2">
@@ -168,16 +168,42 @@ const About: React.FC = () => {
             >
               <span>GitHub →</span>
             </a>
-            <a
-              href="https://bsky.app/profile/dnlklmn.online"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="contact-nav-link text-sm leading-relaxed"
-              style={{ color: "inherit", textDecoration: "none" }}
-            >
-              <span>Bluesky →</span>
-            </a>
           </div>
+        </div>
+
+        <div className={`${row} px-2 pt-12 pb-2`}>
+          <h2 className="text-3xl font-bold">About</h2>
+        </div>
+
+        {/* Spacer */}
+        <div className={`${row} h-12`} />
+
+        {/* About — golden split inside the middle half: photo | text.
+            38.2 / 61.8 of the half = 19.098% / 30.902% of the row. */}
+        <div className={row}>
+          <div className={`${cell} w-1/4 p-2`} />
+          <div className={`${cell} w-[19.098%] p-2`}>
+            <img
+              src={portrait}
+              alt="Daniel Kalman"
+              className="block w-full h-auto"
+            />
+          </div>
+          <div className={`${cell} w-[30.902%] flex flex-col gap-4 p-2 pb-12`}>
+            <p className="text-sm leading-relaxed">
+              Users trust software they understand. I enjoy working out their mental
+              models, then presenting the task at hand in a way they find easy to
+              follow.
+            </p>
+            <p className="text-sm leading-relaxed">
+              Everyone builds with AI now. I’ve built research frameworks,
+              Claude skills, agentic features and eval pipelines to prove the
+              output holds up. But I don’t hand over the judgement: weighing
+              options and deciding what’s really needed is still entirely
+              mine. Because that’s my favorite part.
+            </p>
+          </div>
+          <div className="w-1/4 p-2" />
         </div>
 
         <div className={`${row} px-2 pt-12 pb-2`}>
@@ -202,9 +228,11 @@ const About: React.FC = () => {
                   Zulip - Open source team chat
                 </p>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
-                  As part of the core team I design the web and desktop apps,
-                  take proposals from research through to shipped code, and look
-                  after the design system.
+                  I’m responsible for design direction and planning across the
+                  web and desktop apps, and take proposals from research through
+                  to shipped code. The design system I’m building lets the team
+                  move without waiting on me, and all of it happens in the open
+                  at chat.zulip.org.
                 </p>
               </div>
               <p className="text-sm leading-relaxed opacity-50">

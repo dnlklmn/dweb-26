@@ -126,15 +126,6 @@ const ContactPage: React.FC = () => {
             <span>LinkedIn →</span>
           </a>
           <a
-            href="https://bsky.app/profile/dnlklmn.online"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="contact-nav-link text-sm leading-relaxed"
-            style={{ color: "inherit", textDecoration: "none" }}
-          >
-            <span>Bluesky →</span>
-          </a>
-          <a
             href="https://github.com/dnlklmn"
             target="_blank"
             rel="noopener noreferrer"

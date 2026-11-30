@@ -33,9 +33,9 @@ export const OVERVIEW = {
     "SatoshiPay",
   ],
   /** The landing page's opening line — the first thing a visitor reads. */
-  bio: "I think in systems, design and build with AI, then prove it works for people and agents.",
+  bio: "I design technical products. Mostly in the open.",
   philosophy:
-    "Designer who codes. I think in systems, design and build with AI, then prove it works for people and agents. I build prototypes to validate ideas fast and design systems to keep things from falling apart.",
+    "Designer who codes. I design technical products. Mostly in the open. I build prototypes to validate ideas fast and design systems to keep things from falling apart.",
   skills: [
     "Figma",
     "React",
@@ -51,7 +51,6 @@ export const OVERVIEW = {
   links: {
     linkedin: "https://www.linkedin.com/in/dnlklmn/",
     github: "https://github.com/dnlklmn",
-    bluesky: "https://bsky.app/profile/dnlklmn.online",
     ask: "https://danielkalman.design/ask",
     mcp: "https://danielkalman.design/api/mcp",
   },
@@ -311,7 +310,7 @@ export const EXPERIENCE = [
     end: "Present",
     location: "Berlin, Germany",
     summary:
-      "As part of the core team I design the web and desktop apps, take proposals from research through to shipped code, and look after the design system.",
+      "I’m responsible for design direction and planning across the web and desktop apps, and take proposals from research through to shipped code. The design system I’m building lets the team move without waiting on me, and all of it happens in the open at chat.zulip.org.",
   },
   {
     company: "Biene Club",
