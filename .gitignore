@@ -31,3 +31,8 @@ tmp-linkedin/
 
 # Playwright MCP tool output
 .playwright-mcp/
+
+# Claude Code worktrees — throwaway copies of this project. Not ignoring them
+# makes Tailwind scan them as source files, and a deleted worktree then breaks
+# the CSS build with ENOENT.
+.claude/worktrees/
