@@ -33,67 +33,67 @@ Links:
 
 ### Zulip — Open source team chat
 
-April 2026 – Present · Berlin, Germany
+Principal Product Designer · April 2026 – Present · Berlin, Germany
 
-I’m responsible for design direction and planning across the web and desktop apps, and take proposals from research through to shipped code. The design system I’m building lets the team move without waiting on me, and all of it happens in the open at chat.zulip.org.
+I own design direction for the web and desktop apps, from proposal through to shipped code. I wrote the design system’s rulebook and eleven component specs, then built a design review any contributor can run on a pull request, so the team gets a design opinion without waiting for me. All of it happens in the open at chat.zulip.org.
 
-### Biene Club — AI consulting
+### Biene Club — Independent practice
 
-March 2026 – Present · Berlin, Germany
+Freelance Product Designer · March 2026 – Present · Berlin, Germany
 
-My own practice. I take a feature from research and design through to working code, and write the evals that show it holds up.
+The name I take contract work under. I take a feature from research and design through to working code, and write the evals that show it holds up.
 
 ### Entropy — Blockchain workflow automation platform
 
-June 2025 – March 2026 · Berlin, Germany
+Principal Product Designer · June 2025 – March 2026 · Berlin, Germany
 
-Responsible for everything design. Research and ideation, building and testing prototypes and planning execution of the front end.
+Sole designer on a visual workflow builder. I settled the node model through testing, a small set of atomic blocks with one purpose each rather than a node per use case, and shipped the front end in Svelte.
 
 ### Radicle — Sovereign code collaboration
 
-May 2023 – June 2025 · Berlin, Germany
+Staff Product Designer · May 2023 – June 2025 · Berlin, Germany
 
-Responsible for the UX of the web and desktop apps, and the design system. Also refined the front end, implemented the design system and worked on the visual design of the apps.
+I owned the design language for the whole ecosystem: tokens through Tokens Studio and Style Dictionary into production CSS, components in Figma and Svelte, icon system, light and dark. GitHub’s mental models don’t apply to peer-to-peer, so the patterns had to be invented and then made to feel obvious.
 
 ### Parity Technologies — Products for Polkadot
 
-October 2021 – January 2024 · Berlin, Germany
+Staff Product Designer, Design Systems · October 2021 – January 2024 · Berlin, Germany
 
-As a product designer at Parity, helped create the Polkadot design system and worked on decentralized apps like the Delegation Dashboard and Multisig Commander.
+I built the Polkadot design system and got it adopted across an ecosystem of apps built by teams I had no authority over. Designed the Delegation Dashboard and Multisig Commander, two data-heavy apps that had to make delegation and multi-signature approvals legible to non-technical users.
 
 ### Quarters — Co-living management platform
 
-November 2020 – May 2021 · Berlin, Germany
+Lead Product Designer · November 2020 – May 2021 · Berlin, Germany
 
 An attempt to return to web2 that did not stick — the work I care about is in decentralization and distributed systems.
 
 ### SatoshiPay — Cryptocurrency payments and content monetization
 
-March 2018 – November 2020 · Berlin, Germany
+Senior Product Designer · March 2018 – November 2020 · Berlin, Germany
 
 As the first product designer, designed and built prototypes for monetizing content using cryptocurrency, and an app to facilitate cross-border payments.
 
 ### Linkurious — Graph visualization and analysis
 
-January 2017 – July 2017 · Paris, France
+UX Consultant · January 2017 – July 2017 · Paris, France
 
 As a UX consultant, helped Linkurious improve the usability of their graph visualization tool.
 
 ### TOTL — Automatic journaling app
 
-January 2015 – July 2017 · San Francisco, CA
+Product Designer · January 2015 – July 2017 · San Francisco, CA
 
 An experimental project that refined my skills in data visualization and rapid prototyping, and taught me the importance of user research and testing.
 
 ### Dotloop — Paperless real estate transaction management
 
-January 2015 – April 2015 · San Francisco, CA
+UX Consultant · January 2015 – April 2015 · San Francisco, CA
 
 Integrated a camera into the Dotloop app so real estate agents could document property acquisitions. The company was acquired by Zillow shortly after.
 
 ### Prezi — Zooming presentation software
 
-July 2011 – December 2014 · Budapest, Hungary
+UX Designer · July 2011 – December 2014 · Budapest, Hungary
 
 My first job as a UX designer. Learned about user research, A/B testing and how rapid prototyping supports both. Designed the capability to reuse content from previous presentations.
 

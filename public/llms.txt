@@ -24,17 +24,17 @@ Links:
 
 ## Experience
 
-- April 2026 – Present · Zulip (Open source team chat) · Berlin, Germany
-- March 2026 – Present · Biene Club (AI consulting) · Berlin, Germany
-- June 2025 – March 2026 · Entropy (Blockchain workflow automation platform) · Berlin, Germany
-- May 2023 – June 2025 · Radicle (Sovereign code collaboration) · Berlin, Germany
-- October 2021 – January 2024 · Parity Technologies (Products for Polkadot) · Berlin, Germany
-- November 2020 – May 2021 · Quarters (Co-living management platform) · Berlin, Germany
-- March 2018 – November 2020 · SatoshiPay (Cryptocurrency payments and content monetization) · Berlin, Germany
-- January 2017 – July 2017 · Linkurious (Graph visualization and analysis) · Paris, France
-- January 2015 – July 2017 · TOTL (Automatic journaling app) · San Francisco, CA
-- January 2015 – April 2015 · Dotloop (Paperless real estate transaction management) · San Francisco, CA
-- July 2011 – December 2014 · Prezi (Zooming presentation software) · Budapest, Hungary
+- April 2026 – Present · Principal Product Designer, Zulip (Open source team chat) · Berlin, Germany
+- March 2026 – Present · Freelance Product Designer, Biene Club (Independent practice) · Berlin, Germany
+- June 2025 – March 2026 · Principal Product Designer, Entropy (Blockchain workflow automation platform) · Berlin, Germany
+- May 2023 – June 2025 · Staff Product Designer, Radicle (Sovereign code collaboration) · Berlin, Germany
+- October 2021 – January 2024 · Staff Product Designer, Design Systems, Parity Technologies (Products for Polkadot) · Berlin, Germany
+- November 2020 – May 2021 · Lead Product Designer, Quarters (Co-living management platform) · Berlin, Germany
+- March 2018 – November 2020 · Senior Product Designer, SatoshiPay (Cryptocurrency payments and content monetization) · Berlin, Germany
+- January 2017 – July 2017 · UX Consultant, Linkurious (Graph visualization and analysis) · Paris, France
+- January 2015 – July 2017 · Product Designer, TOTL (Automatic journaling app) · San Francisco, CA
+- January 2015 – April 2015 · UX Consultant, Dotloop (Paperless real estate transaction management) · San Francisco, CA
+- July 2011 – December 2014 · UX Designer, Prezi (Zooming presentation software) · Budapest, Hungary
 
 ---
 

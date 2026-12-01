@@ -115,7 +115,7 @@ function llmsTxt() {
   out.push("## Experience");
   out.push("");
   for (const job of EXPERIENCE) {
-    out.push(`- ${job.start} – ${job.end} · ${job.company} (${job.descriptor}) · ${job.location}`);
+    out.push(`- ${job.start} – ${job.end} · ${job.role}, ${job.company} (${job.descriptor}) · ${job.location}`);
   }
 
   out.push(rule);
@@ -207,7 +207,7 @@ function llmsFullTxt() {
     out.push("");
     out.push(`### ${job.company} — ${job.descriptor}`);
     out.push("");
-    out.push(`${job.start} – ${job.end} · ${job.location}`);
+    out.push(`${job.role} · ${job.start} – ${job.end} · ${job.location}`);
     out.push("");
     out.push(job.summary);
   }

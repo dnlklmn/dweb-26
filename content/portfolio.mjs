@@ -305,51 +305,57 @@ export const CASE_STUDIES = [
 export const EXPERIENCE = [
   {
     company: "Zulip",
+    role: "Principal Product Designer",
     descriptor: "Open source team chat",
     start: "April 2026",
     end: "Present",
     location: "Berlin, Germany",
     summary:
-      "I’m responsible for design direction and planning across the web and desktop apps, and take proposals from research through to shipped code. The design system I’m building lets the team move without waiting on me, and all of it happens in the open at chat.zulip.org.",
+      "I own design direction for the web and desktop apps, from proposal through to shipped code. I wrote the design system’s rulebook and eleven component specs, then built a design review any contributor can run on a pull request, so the team gets a design opinion without waiting for me. All of it happens in the open at chat.zulip.org.",
   },
   {
     company: "Biene Club",
-    descriptor: "AI consulting",
+    role: "Freelance Product Designer",
+    descriptor: "Independent practice",
     start: "March 2026",
     end: "Present",
     location: "Berlin, Germany",
     summary:
-      "My own practice. I take a feature from research and design through to working code, and write the evals that show it holds up.",
+      "The name I take contract work under. I take a feature from research and design through to working code, and write the evals that show it holds up.",
   },
   {
     company: "Entropy",
+    role: "Principal Product Designer",
     descriptor: "Blockchain workflow automation platform",
     start: "June 2025",
     end: "March 2026",
     location: "Berlin, Germany",
     summary:
-      "Responsible for everything design. Research and ideation, building and testing prototypes and planning execution of the front end.",
+      "Sole designer on a visual workflow builder. I settled the node model through testing, a small set of atomic blocks with one purpose each rather than a node per use case, and shipped the front end in Svelte.",
   },
   {
     company: "Radicle",
+    role: "Staff Product Designer",
     descriptor: "Sovereign code collaboration",
     start: "May 2023",
     end: "June 2025",
     location: "Berlin, Germany",
     summary:
-      "Responsible for the UX of the web and desktop apps, and the design system. Also refined the front end, implemented the design system and worked on the visual design of the apps.",
+      "I owned the design language for the whole ecosystem: tokens through Tokens Studio and Style Dictionary into production CSS, components in Figma and Svelte, icon system, light and dark. GitHub’s mental models don’t apply to peer-to-peer, so the patterns had to be invented and then made to feel obvious.",
   },
   {
     company: "Parity Technologies",
+    role: "Staff Product Designer, Design Systems",
     descriptor: "Products for Polkadot",
     start: "October 2021",
     end: "January 2024",
     location: "Berlin, Germany",
     summary:
-      "As a product designer at Parity, helped create the Polkadot design system and worked on decentralized apps like the Delegation Dashboard and Multisig Commander.",
+      "I built the Polkadot design system and got it adopted across an ecosystem of apps built by teams I had no authority over. Designed the Delegation Dashboard and Multisig Commander, two data-heavy apps that had to make delegation and multi-signature approvals legible to non-technical users.",
   },
   {
     company: "Quarters",
+    role: "Lead Product Designer",
     descriptor: "Co-living management platform",
     start: "November 2020",
     end: "May 2021",
@@ -359,6 +365,7 @@ export const EXPERIENCE = [
   },
   {
     company: "SatoshiPay",
+    role: "Senior Product Designer",
     descriptor: "Cryptocurrency payments and content monetization",
     start: "March 2018",
     end: "November 2020",
@@ -368,6 +375,7 @@ export const EXPERIENCE = [
   },
   {
     company: "Linkurious",
+    role: "UX Consultant",
     descriptor: "Graph visualization and analysis",
     start: "January 2017",
     end: "July 2017",
@@ -377,6 +385,7 @@ export const EXPERIENCE = [
   },
   {
     company: "TOTL",
+    role: "Product Designer",
     descriptor: "Automatic journaling app",
     start: "January 2015",
     end: "July 2017",
@@ -386,6 +395,7 @@ export const EXPERIENCE = [
   },
   {
     company: "Dotloop",
+    role: "UX Consultant",
     descriptor: "Paperless real estate transaction management",
     start: "January 2015",
     end: "April 2015",
@@ -395,6 +405,7 @@ export const EXPERIENCE = [
   },
   {
     company: "Prezi",
+    role: "UX Designer",
     descriptor: "Zooming presentation software",
     start: "July 2011",
     end: "December 2014",

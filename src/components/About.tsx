@@ -224,15 +224,16 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Zulip - Open source team chat
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Zulip - Open source team chat
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    Principal Product Designer
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
-                  I’m responsible for design direction and planning across the
-                  web and desktop apps, and take proposals from research through
-                  to shipped code. The design system I’m building lets the team
-                  move without waiting on me, and all of it happens in the open
-                  at chat.zulip.org.
+                  I own design direction for the web and desktop apps, from proposal through to shipped code. I wrote the design system’s rulebook and eleven component specs, then built a design review any contributor can run on a pull request, so the team gets a design opinion without waiting for me. All of it happens in the open at chat.zulip.org.
                 </p>
               </div>
               <p className="text-sm leading-relaxed opacity-50">
@@ -257,13 +258,16 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Biene Club - AI consulting
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Biene Club - AI consulting
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    Freelance Product Designer
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
-                  My own practice. I take a feature from research and design
-                  through to working code, and write the evals that show it
-                  holds up.
+                  The name I take contract work under. I take a feature from research and design through to working code, and write the evals that show it holds up.
                 </p>
               </div>
               <p className="text-sm leading-relaxed opacity-50">
@@ -289,13 +293,16 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Entropy - Blockchain workflow automation platform
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Entropy - Blockchain workflow automation platform
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    Principal Product Designer
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
-                  I am responsible for everything design. Research and ideation,
-                  building and testing prototypes and planning execution of the
-                  front end.
+                  Sole designer on a visual workflow builder. I settled the node model through testing, a small set of atomic blocks with one purpose each rather than a node per use case, and shipped the front end in Svelte.
                 </p>
               </div>
               <p className="text-sm leading-relaxed opacity-50">
@@ -322,14 +329,16 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Radicle - Sovereign code collaboration
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Radicle - Sovereign code collaboration
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    Staff Product Designer
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
-                  I was responsible for the UX of the web and desktop apps, and
-                  the design system. I also helped refine the front end,
-                  implement the design system and work on the visual design of
-                  the apps once the designs were done.
+                  I owned the design language for the whole ecosystem: tokens through Tokens Studio and Style Dictionary into production CSS, components in Figma and Svelte, icon system, light and dark. GitHub’s mental models don’t apply to peer-to-peer, so the patterns had to be invented and then made to feel obvious.
                 </p>
               </div>
               <p className="text-sm leading-relaxed opacity-50">
@@ -356,13 +365,16 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Parity Technologies - Products for Polkadot
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Parity Technologies - Products for Polkadot
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    Staff Product Designer, Design Systems
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
-                  As a product designer at Parity, I helped create the Polkadot
-                  design system, and worked on decentralized apps like the
-                  Delegation Dashboard and Multisig Commander.
+                  I built the Polkadot design system and got it adopted across an ecosystem of apps built by teams I had no authority over. Designed the Delegation Dashboard and Multisig Commander, two data-heavy apps that had to make delegation and multi-signature approvals legible to non-technical users.
                 </p>
               </div>
               <p className="text-sm leading-relaxed opacity-50">
@@ -388,9 +400,14 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Quarters - Co-living management platform
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Quarters - Co-living management platform
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    Lead Product Designer
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
                   I joined Quarters as a (failed) attempt to return to web2. I
                   quickly realized my heart lies with decenrtralization and
@@ -425,9 +442,14 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  SatoshiPay - Cryptocurrency payments and content monetization
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    SatoshiPay - Cryptocurrency payments and content monetization
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    Senior Product Designer
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
                   As the first product designer I designed and build prototypes
                   for monetizing content using cryptocurrency, and an app to
@@ -456,9 +478,14 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Linkurious - Graph visualization and analysis
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Linkurious - Graph visualization and analysis
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    UX Consultant
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
                   As a UX consultant I helped Linkurious improve the usability
                   of their graph visualization tool.
@@ -488,9 +515,14 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  TOTL - Automatic journaling app
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    TOTL - Automatic journaling app
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    Product Designer
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
                   Joining this experimental project helped refine my skills in
                   data visualization and rapid prototyping. I also learned a lot
@@ -517,9 +549,14 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Dotloop - Paperless real estate transaction management
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Dotloop - Paperless real estate transaction management
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    UX Consultant
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
                   I helped integrate a camera into the Dotloop app to make it
                   easier for real estate agents to document the acquisition of
@@ -552,9 +589,14 @@ const About: React.FC = () => {
           <div className={`${cell} w-1/2 p-2 overflow-hidden`}>
             <div className="flex flex-col justify-between h-full">
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
-                  Prezi - Zooming presentation software
-                </p>
+                <div className="flex flex-col">
+                  <p className="text-sm font-bold leading-relaxed w-full md:w-3/4">
+                    Prezi - Zooming presentation software
+                  </p>
+                  <p className="text-sm leading-relaxed opacity-50 w-full md:w-3/4">
+                    UX Designer
+                  </p>
+                </div>
                 <p className="text-sm leading-relaxed w-full md:w-3/4">
                   My first job with the time UX designer, I learned about the
                   importance of user research, A/B testing, and how rapid
