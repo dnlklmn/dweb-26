@@ -162,12 +162,32 @@ function createMcpServer() {
   return server;
 }
 
+// Stateless, POST-only. A GET would open a standalone SSE stream that never
+// closes on its own, keeping the function alive (and billing provisioned
+// memory) until Vercel's maxDuration kills it. A stateless server has nothing
+// to push on that stream, so the spec-sanctioned answer is 405.
 export default async function handler(req: any, res: any) {
+  if (req.method !== "POST") {
+    res.setHeader("Allow", "POST");
+    return res.status(405).json({
+      jsonrpc: "2.0",
+      error: { code: -32000, message: "Method not allowed. This MCP server is stateless; use POST." },
+      id: null,
+    });
+  }
+
   const transport = new StreamableHTTPServerTransport({
     sessionIdGenerator: undefined,
+    // Plain JSON responses: the request ends as soon as the tool returns.
+    enableJsonResponse: true,
+  });
+  const server = createMcpServer();
+
+  res.on("close", () => {
+    transport.close();
+    server.close();
   });
 
-  const server = createMcpServer();
   await server.connect(transport);
   await transport.handleRequest(req, res, req.body);
 }
