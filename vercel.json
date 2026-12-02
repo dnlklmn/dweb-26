@@ -1,6 +1,10 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "functions": {
+    "api/mcp.ts": { "maxDuration": 20 },
+    "api/chat.ts": { "maxDuration": 35 }
+  },
   "rewrites": [
     { "source": "/about", "destination": "/about/index.html" },
     { "source": "/notes", "destination": "/notes/index.html" },
